@@ -1,1 +1,1 @@
-# sank-game
+# sanke-game
